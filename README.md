@@ -38,7 +38,7 @@ Book-Recommendation-System/
 2. The selected book's index is retrieved.
 3. Cosine similarity scores are calculated from the precomputed similarity matrix.
 4. Top similar books are identified.
-5. Recommended books along with their cover images and authors are displayed.
+5. Recommended the books.
 
 ## ⚙️ Installation
 
